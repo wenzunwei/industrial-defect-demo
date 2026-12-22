@@ -53,4 +53,6 @@ infer.py          ONNX 推理入口
 
 Python · PyTorch · TorchVision · OpenCV · ONNX · ONNX Runtime
 
-[License](licenses/README.md): [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
+## 许可证
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) · [许可与署名](licenses/README.md)
