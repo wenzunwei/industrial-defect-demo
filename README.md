@@ -52,3 +52,5 @@ infer.py          ONNX 推理入口
 ## 技术栈
 
 Python · PyTorch · TorchVision · OpenCV · ONNX · ONNX Runtime
+
+原创代码采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)，授权范围不含第三方材料及 ONNX 权重。样例原图与经裁剪、叠加预测结果的展示图源自 [KolektorSDD2](https://www.vicos.si/resources/kolektorsdd2/)（Božič 等，2021），适用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。
